@@ -1,0 +1,83 @@
+# Real Irish sports grounds: 32 GAA county grounds (all-island), League of
+# Ireland Premier/First Division grounds, IRFU rugby stadiums, and several
+# well-known GAA club grounds. Coordinates are city/town-level (accurate
+# enough for the environment sensor's weather lookup, not surveyed pitch
+# corners).
+#
+# This list currently has 64 real, named venues. It is NOT hard-capped at
+# that number - add more entries in the same shape (zone/stadium_name/
+# city/capacity/latitude/longitude) to grow it toward 104; every other
+# component (simulator, fog node, backend, dashboard) already scales to
+# however many entries are in this file.
+stadiums:
+  # --- GAA county grounds (32 counties, all-island) ---
+  - { zone: casement-park,        stadium_name: "Casement Park",              city: "Belfast",         capacity: 34578, latitude: 54.5987, longitude: -5.9649 }
+  - { zone: athletic-grounds,     stadium_name: "The Athletic Grounds",       city: "Armagh",          capacity: 18000, latitude: 54.3494, longitude: -6.6539 }
+  - { zone: cullen-park,          stadium_name: "Netwatch Cullen Park",       city: "Carlow",          capacity: 12000, latitude: 52.8357, longitude: -6.9263 }
+  - { zone: breffni-park,         stadium_name: "Kingspan Breffni Park",      city: "Cavan",           capacity: 27128, latitude: 53.9954, longitude: -7.3606 }
+  - { zone: cusack-park-ennis,    stadium_name: "Cusack Park",                city: "Ennis",           capacity: 19000, latitude: 52.8446, longitude: -8.9857 }
+  - { zone: pairc-ui-chaoimh,     stadium_name: "Páirc Uí Chaoimh",           city: "Cork",            capacity: 45000, latitude: 51.8999, longitude: -8.4628 }
+  - { zone: celtic-park-derry,    stadium_name: "Celtic Park",                city: "Derry",           capacity: 22000, latitude: 54.9953, longitude: -7.3088 }
+  - { zone: maccumhaill-park,     stadium_name: "MacCumhaill Park",           city: "Ballybofey",      capacity: 15446, latitude: 54.7969, longitude: -7.7826 }
+  - { zone: pairc-esler,          stadium_name: "Páirc Esler",                city: "Newry",           capacity: 25000, latitude: 54.1752, longitude: -6.3401 }
+  - { zone: croke-park,           stadium_name: "Croke Park",                 city: "Dublin",          capacity: 82300, latitude: 53.3607, longitude: -6.2111 }
+  - { zone: brewster-park,        stadium_name: "Brewster Park",              city: "Enniskillen",     capacity: 13000, latitude: 54.3477, longitude: -7.6347 }
+  - { zone: pearse-stadium,       stadium_name: "Pearse Stadium",             city: "Galway",          capacity: 26197, latitude: 53.2639, longitude: -9.0793 }
+  - { zone: fitzgerald-stadium,   stadium_name: "Fitzgerald Stadium",         city: "Killarney",       capacity: 35000, latitude: 52.0574, longitude: -9.5183 }
+  - { zone: st-conleths-park,     stadium_name: "St Conleth's Park",          city: "Newbridge",       capacity: 12000, latitude: 53.1797, longitude: -6.8021 }
+  - { zone: nowlan-park,          stadium_name: "UPMC Nowlan Park",           city: "Kilkenny",        capacity: 27800, latitude: 52.6528, longitude: -7.2432 }
+  - { zone: omoore-park,          stadium_name: "O'Moore Park",               city: "Portlaoise",      capacity: 20000, latitude: 53.0320, longitude: -7.3003 }
+  - { zone: pairc-sean-mac-diarmada, stadium_name: "Páirc Seán Mac Diarmada", city: "Carrick-on-Shannon", capacity: 18000, latitude: 53.9450, longitude: -8.0913 }
+  - { zone: gaelic-grounds,       stadium_name: "TUS Gaelic Grounds",         city: "Limerick",        capacity: 44023, latitude: 52.6578, longitude: -8.6108 }
+  - { zone: pearse-park-longford, stadium_name: "Glennon Brothers Pearse Park", city: "Longford",      capacity: 12000, latitude: 53.7269, longitude: -7.7917 }
+  - { zone: gaelic-grounds-drogheda, stadium_name: "Páirc Mhuire",            city: "Drogheda",        capacity: 12000, latitude: 53.7178, longitude: -6.3478 }
+  - { zone: machale-park,         stadium_name: "MacHale Park",               city: "Castlebar",       capacity: 25369, latitude: 53.8594, longitude: -9.2981 }
+  - { zone: pairc-tailteann,      stadium_name: "Páirc Tailteann",            city: "Navan",           capacity: 18000, latitude: 53.6531, longitude: -6.6798 }
+  - { zone: st-tiernachs-park,    stadium_name: "St Tiernach's Park",         city: "Clones",          capacity: 33000, latitude: 54.1789, longitude: -7.2280 }
+  - { zone: oconnor-park,         stadium_name: "O'Connor Park",              city: "Tullamore",       capacity: 20000, latitude: 53.2739, longitude: -7.4939 }
+  - { zone: dr-hyde-park,         stadium_name: "Dr Hyde Park",               city: "Roscommon",       capacity: 25550, latitude: 53.6330, longitude: -8.1889 }
+  - { zone: markievicz-park,      stadium_name: "Markievicz Park",            city: "Sligo",           capacity: 16500, latitude: 54.2711, longitude: -8.4691 }
+  - { zone: semple-stadium,       stadium_name: "Semple Stadium",             city: "Thurles",         capacity: 45690, latitude: 52.6794, longitude: -7.8069 }
+  - { zone: healy-park,           stadium_name: "Healy Park",                 city: "Omagh",           capacity: 20000, latitude: 54.6006, longitude: -7.3025 }
+  - { zone: walsh-park,           stadium_name: "Walsh Park",                 city: "Waterford",       capacity: 15000, latitude: 52.2592, longitude: -7.1105 }
+  - { zone: cusack-park-mullingar, stadium_name: "Cusack Park",               city: "Mullingar",       capacity: 15000, latitude: 53.5311, longitude: -7.3353 }
+  - { zone: wexford-park,         stadium_name: "Chadwicks Wexford Park",     city: "Wexford",         capacity: 25700, latitude: 52.3348, longitude: -6.4568 }
+  - { zone: aughrim,              stadium_name: "Echelon Park (Aughrim)",     city: "Aughrim",         capacity: 7000,  latitude: 52.8527, longitude: -6.3354 }
+
+  # --- League of Ireland (Premier + First Division grounds) ---
+  - { zone: tallaght-stadium,     stadium_name: "Tallaght Stadium",           city: "Dublin",          capacity: 10500, latitude: 53.2880, longitude: -6.3735 }
+  - { zone: dalymount-park,       stadium_name: "Dalymount Park",             city: "Dublin",          capacity: 12200, latitude: 53.3563, longitude: -6.2716 }
+  - { zone: richmond-park,        stadium_name: "Richmond Park",              city: "Dublin",          capacity: 8000,  latitude: 53.3358, longitude: -6.2934 }
+  - { zone: tolka-park,           stadium_name: "Tolka Park",                 city: "Dublin",          capacity: 5350,  latitude: 53.3662, longitude: -6.2543 }
+  - { zone: head-in-the-game-park, stadium_name: "Head in the Game Park",     city: "Drogheda",        capacity: 5000,  latitude: 53.7124, longitude: -6.3641 }
+  - { zone: oriel-park,           stadium_name: "Oriel Park",                 city: "Dundalk",         capacity: 4500,  latitude: 54.0057, longitude: -6.4012 }
+  - { zone: the-showgrounds,      stadium_name: "The Showgrounds",            city: "Sligo",           capacity: 5500,  latitude: 54.2669, longitude: -8.4796 }
+  - { zone: eamonn-deacy-park,    stadium_name: "Eamonn Deacy Park",          city: "Galway",          capacity: 5900,  latitude: 53.2880, longitude: -9.0409 }
+  - { zone: brandywell-stadium,   stadium_name: "Brandywell Stadium",         city: "Derry",           capacity: 4632,  latitude: 54.9873, longitude: -7.3341 }
+  - { zone: rsc-waterford,        stadium_name: "Regional Sports Centre",     city: "Waterford",       capacity: 8000,  latitude: 52.2629, longitude: -7.1469 }
+  - { zone: turners-cross,        stadium_name: "Turners Cross",              city: "Cork",            capacity: 7485,  latitude: 51.8911, longitude: -8.4629 }
+  - { zone: athlone-town-stadium, stadium_name: "Athlone Town Stadium",       city: "Athlone",         capacity: 5000,  latitude: 53.4171, longitude: -7.9403 }
+  - { zone: carlisle-grounds,     stadium_name: "Carlisle Grounds",           city: "Bray",            capacity: 4000,  latitude: 53.2022, longitude: -6.0982 }
+  - { zone: st-colmans-park,      stadium_name: "St Colman's Park",           city: "Cobh",            capacity: 2500,  latitude: 51.8503, longitude: -8.2941 }
+  - { zone: markets-field,        stadium_name: "Markets Field",              city: "Limerick",        capacity: 4500,  latitude: 52.6599, longitude: -8.6251 }
+  - { zone: ucd-bowl,             stadium_name: "UCD Bowl",                   city: "Dublin",          capacity: 3000,  latitude: 53.3069, longitude: -6.2229 }
+  - { zone: ferrycarrig-park,     stadium_name: "Ferrycarrig Park",           city: "Wexford",         capacity: 2500,  latitude: 52.3532, longitude: -6.4744 }
+  - { zone: finn-park,            stadium_name: "Finn Park",                  city: "Ballybofey",      capacity: 4230,  latitude: 54.7975, longitude: -7.7860 }
+  - { zone: mounthawk-park,       stadium_name: "Mounthawk Park",             city: "Tralee",          capacity: 5000,  latitude: 52.2782, longitude: -9.6861 }
+  - { zone: city-calling-stadium, stadium_name: "City Calling Stadium",       city: "Longford",        capacity: 5000,  latitude: 53.7268, longitude: -7.7889 }
+
+  # --- Rugby (IRFU provincial + club grounds) ---
+  - { zone: aviva-stadium,        stadium_name: "Aviva Stadium",               city: "Dublin",         capacity: 51700, latitude: 53.3352, longitude: -6.2286 }
+  - { zone: thomond-park,         stadium_name: "Thomond Park",                city: "Limerick",       capacity: 25600, latitude: 52.6782, longitude: -8.6130 }
+  - { zone: rds-arena,            stadium_name: "RDS Arena",                   city: "Dublin",         capacity: 18500, latitude: 53.3253, longitude: -6.2290 }
+  - { zone: kingspan-stadium,     stadium_name: "Kingspan Stadium (Ravenhill)", city: "Belfast",       capacity: 18196, latitude: 54.5800, longitude: -5.9130 }
+  - { zone: musgrave-park,        stadium_name: "Musgrave Park",               city: "Cork",           capacity: 8008,  latitude: 51.9072, longitude: -8.4837 }
+  - { zone: energia-park,         stadium_name: "Energia Park (Donnybrook)",   city: "Dublin",         capacity: 18000, latitude: 53.3173, longitude: -6.2286 }
+
+  # --- Additional well-known GAA club grounds ---
+  - { zone: parnell-park,         stadium_name: "Parnell Park",                city: "Dublin",         capacity: 10800, latitude: 53.3856, longitude: -6.2156 }
+  - { zone: corrigan-park,        stadium_name: "Corrigan Park",               city: "Belfast",        capacity: 12000, latitude: 54.5987, longitude: -5.9670 }
+  - { zone: st-brendans-park,     stadium_name: "St Brendan's Park",           city: "Birr",           capacity: 8000,  latitude: 53.0941, longitude: -7.9109 }
+  - { zone: pairc-ui-rinn,        stadium_name: "Páirc Uí Rinn",               city: "Cork",           capacity: 12000, latitude: 51.8880, longitude: -8.4579 }
+  - { zone: fraher-field,         stadium_name: "Fraher Field",                city: "Dungarvan",      capacity: 9500,  latitude: 52.0935, longitude: -7.6224 }
+  - { zone: macdonagh-park,       stadium_name: "MacDonagh Park",              city: "Nenagh",         capacity: 12000, latitude: 52.8621, longitude: -8.1979 }

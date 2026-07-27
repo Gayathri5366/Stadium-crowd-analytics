@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stadium-crowd-analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">&#9679;</span>
+      <div>
+        <h1>Stadium-crowd-analytics</h1>
+        
+      </div>
+    </div>
+    <div class="search-wrap">
+      <input type="search" id="search-input" placeholder="Search stadium or city&hellip;">
+    </div>
+  </header>
+
+  <section class="health-strip" id="health-strip">
+    <div class="health-tile">
+      <span class="health-label">Stadiums Reporting</span>
+      <span class="health-value" id="stat-count">&mdash;</span>
+    </div>
+    <div class="health-tile">
+      <span class="health-label">Avg Occupancy</span>
+      <span class="health-value" id="stat-avg-occupancy">&mdash;</span>
+    </div>
+    <div class="health-tile">
+      <span class="health-label">Busiest Venue</span>
+      <span class="health-value health-value--sm" id="stat-busiest">&mdash;</span>
+    </div>
+    <div class="health-tile health-tile--alert">
+      <span class="health-label">Alerts (recent)</span>
+      <span class="health-value" id="stat-alerts">&mdash;</span>
+    </div>
+  </section>
+
+  <main class="layout">
+    <section class="table-panel">
+      <div class="panel-title">
+        <h2>Venue Roster</h2>
+        <span class="count-pill" id="visible-count">0 shown</span>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="stadium-table">
+          <thead>
+            <tr>
+              <th data-sort="stadium_name">Stadium</th>
+              <th data-sort="city">City</th>
+              <th data-sort="capacity">Capacity</th>
+              <th data-sort="occupancy">Occupancy</th>
+              <th data-sort="environment">Temp</th>
+              <th data-sort="noise">Noise</th>
+              <th data-sort="gate_counter">Gate Flow</th>
+              <th data-sort="wifi_density">Wi-Fi</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="stadium-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <aside class="alerts-panel">
+      <div class="panel-title"><h2>Live Alerts</h2></div>
+      <div id="alert-feed" class="alert-feed"></div>
+    </aside>
+  </main>
+
+  <footer class="rules-footer" id="rules-footer"></footer>
+
+  <!-- Detail modal -->
+  <div id="detail-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="detail-name">&mdash;</h3>
+          <span id="detail-meta" class="detail-meta"></span>
+        </div>
+        <button id="detail-close">&times;</button>
+      </div>
+      <div class="detail-metrics" id="detail-metrics"></div>
+      <div class="detail-alerts-title">Recent alerts for this venue</div>
+      <div id="detail-alerts" class="alert-feed"></div>
+    </div>
+  </div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
